@@ -102,11 +102,25 @@ File: `dashboard/Adventure_Works_Dashboard.pbix` (open with Power BI Desktop).
 
 Every page has slicers (filters) so users can drill down by year, category, country and more.
 
-<!-- Add your dashboard screenshots to the images/ folder and uncomment: -->
-<!--
-![Executive Overview](images/dashboard_executive_overview.png)
-![Product Analytics](images/dashboard_product_analytics.png)
--->
+### Dashboard Preview
+
+**Executive Overview**
+![Executive Overview](images/dashboard-executive-overview-page.png)
+
+**Product Analytics**
+![Product Analytics](images/dashboard-product-analytics-page.png)
+
+**Customer Analytics**
+![Customer Analytics](images/dashboard-customer-analytics-page.png)
+
+**Territory Analytics**
+![Territory Analytics](images/dashboard-territory-analytics-page.png)
+
+**Reseller Analytics**
+![Reseller Analytics](images/dashboard-reseller-analytics-page.png)
+
+**Profitability Analytics**
+![Profitability Analytics](images/dashboard-profitability-analytics-page.png)
 
 ---
 
