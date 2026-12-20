@@ -1,0 +1,6 @@
+,order_quantity,unit_price,sales_amount,total_product_cost,profit
+order_quantity,1.0,-0.077,0.304,0.347,-0.154
+unit_price,-0.077,1.0,0.646,0.515,0.6
+sales_amount,0.304,0.646,1.0,0.972,0.201
+total_product_cost,0.347,0.515,0.972,1.0,-0.036
+profit,-0.154,0.6,0.201,-0.036,1.0
